@@ -1,0 +1,15 @@
+{
+  "name": "PadForge",
+  "avoid": [
+    "K2er",
+    "com.k2tap.master",
+    "K2er Studio",
+    "K2Tap"
+  ],
+  "domains": [
+    "k2er.com"
+  ],
+  "colors": [
+    "#006bff"
+  ]
+}

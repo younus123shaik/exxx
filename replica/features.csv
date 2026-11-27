@@ -1,0 +1,20 @@
+feature,area,priority,original,clone,notes
+Detect connected gamepads and keyboards via Android InputManager,hardware,must,yes,yes,implemented in HardwareInputManager.kt
+Gamepad input visualizer and analog stick calibration screen,hardware,must,yes,yes,implemented in HardwareInputManager and OverlayCanvasView
+Shizuku / Wireless Debugging activation handshake for touch injection,activation,must,yes,yes,implemented in ShizukuTouchBridge.kt
+Activation status checker and step-by-step pairing guide,activation,must,yes,yes,implemented in MainActivity and ShizukuTouchBridge
+Installed games library and launcher dashboard,dashboard,must,yes,yes,implemented in MainActivity.kt
+Floating overlay HUD for in-game mapping configuration,overlay,must,yes,yes,implemented in OverlayService.kt
+Virtual Left Analog Stick / WASD movement pad mapping,mapping,must,yes,yes,implemented in KeyMapperEngine.kt
+Virtual Right Analog Stick / Mouse Aim camera control with sensitivity,mapping,must,yes,yes,implemented in KeyMapperEngine.kt
+Single-tap touch point mapping to hardware button,mapping,must,yes,yes,implemented in KeyMapperEngine.kt
+Profile management to save and switch configurations per game,profiles,must,yes,yes,implemented in ProfileRepository.kt
+Floating widget opacity slider to fade controls while playing,overlay,should,yes,yes,implemented in OverlayCanvasView.kt
+Turbo / rapid-fire tap mode with configurable click frequency,mapping,should,yes,yes,implemented in MacroEngine.kt
+Combo key bindings (multi-key triggers),mapping,should,yes,yes,implemented in KeyMapperEngine.kt
+MOBA smart-cast directional skill wheel mapping,mapping,should,yes,partial,directional calculation in KeyMapperEngine
+Macro sequence editor with delay and touch coordinates,mapping,should,yes,yes,implemented in MacroEngine.kt
+Export and import keymap profiles as portable JSON files,profiles,should,yes,yes,implemented in ProfileRepository.kt
+Community cloud profile sharing and browsing,profiles,could,yes,no,local export/import implemented
+Pro / VIP subscription for cloud sync and ad-free experience,monetization,could,yes,yes,100% ad-free and all VIP features unlocked natively
+PC activator desktop companion tool,activation,could,yes,skip,relying on on-device Shizuku and wireless debugging avoids companion PC requirement

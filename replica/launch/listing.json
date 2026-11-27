@@ -1,0 +1,12 @@
+{
+  "avoid": [
+    "K2er",
+    "com.k2tap.master",
+    "K2er Studio"
+  ],
+  "google_play": {
+    "title": "PadForge: Gamepad Mapper",
+    "short_description": "Map any controller, keyboard, and mouse to touch games with zero ads.",
+    "full_description": "PadForge connects your physical gamepads, keyboards, and mice directly to mobile touchscreen games.\n\nPlay your favorite shooter, racing, or action games natively using an external controller without risky app-cloning or intrusive ads.\n\nKey features:\n- Native input mapping via Shizuku with no root required\n- Zero advertisements and no paywalled button mapping\n- Virtual analog sticks with custom sensitivity and deadzone tuning\n- Macro editor and combo button binding\n- Transparent in-game floating overlay\n- Offline profile backup and JSON export\n\nTake control of your games with responsive, low-latency precision."
+  }
+}

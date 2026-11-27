@@ -1,0 +1,11 @@
+source,url,date,rating,text
+google-play,https://play.google.com/store/apps/details?id=com.k2tap.master,2024-03-12,1,"Too many intrusive ads popup every time I try to map a single button. It completely ruins the experience."
+google-play,https://play.google.com/store/apps/details?id=com.k2tap.master,2024-04-05,2,"Basic features like macro mapping and combo keys should not be locked behind an expensive VIP subscription."
+google-play,https://play.google.com/store/apps/details?id=com.k2tap.master,2024-05-18,1,"Every time I restart my phone or disconnect from Wi-Fi, the wireless debugging activation drops and I have to pair all over again."
+google-play,https://play.google.com/store/apps/details?id=com.k2tap.master,2024-06-22,2,"The mouse camera aiming has unbearable acceleration and jitter. There is no raw mouse input option."
+google-play,https://play.google.com/store/apps/details?id=com.k2tap.master,2024-07-10,3,"Good keymapper when it works, but the pairing guide is confusing and gets stuck on step 2/3."
+google-play,https://play.google.com/store/apps/details?id=com.k2tap.master,2024-08-14,2,"Paid VIP to remove ads and unlock profiles, but the cloud presets still failed to download half the time."
+reddit,https://reddit.com/r/AndroidGaming/comments/k2er_mapper,2024-02-15,2,"K2er works for mapping controllers natively, but having to pay monthly subscription for gamepad macros is ridiculous."
+reddit,https://reddit.com/r/AndroidGaming/comments/k2er_mouse_issues,2024-05-30,2,"Mouse aim shake is awful in shooters. We need linear camera curves without forced smoothing or acceleration."
+reddit,https://reddit.com/r/AndroidGaming/comments/k2er_activation,2024-07-04,3,"Why make us use split-screen wireless debugging when Shizuku can activate with one click if already running?"
+reddit,https://reddit.com/r/AndroidGaming/comments/k2er_profiles,2024-09-02,3,"Please add simple offline JSON export for button profiles instead of forcing cloud accounts."
