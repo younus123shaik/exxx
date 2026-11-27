@@ -106,10 +106,22 @@ object ShizukuTouchBridge {
 
     private fun setupPersistentShell() {
         try {
-            shellProcess = Shizuku.newProcess(arrayOf("sh"), null, null)
+            val method = Shizuku::class.java.getDeclaredMethod(
+                "newProcess",
+                Array<String>::class.java,
+                Array<String>::class.java,
+                String::class.java
+            )
+            method.isAccessible = true
+            shellProcess = method.invoke(null, arrayOf("sh"), null, null) as? Process
             shellOutputStream = shellProcess?.outputStream
         } catch (e: Exception) {
-            Log.e(TAG, "Failed to launch Shizuku shell process", e)
+            try {
+                shellProcess = Runtime.getRuntime().exec("sh")
+                shellOutputStream = shellProcess?.outputStream
+            } catch (e2: Exception) {
+                Log.e(TAG, "Failed to launch shell process", e2)
+            }
         }
     }
 
